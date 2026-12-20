@@ -33,4 +33,4 @@ I'm still learning game development, so Figure Fight is also an opportunity for 
 This project is still in development, and I'm REALLY happy with what I've managed to create so far!
 
 # TO PLAY
-ahh, you want to play? REALLY? MY GOSHHH, PLAY HERE PLIS:
+ahh, you want to play? REALLY? MY GOSHHH, PLAY HERE PLIS: https://guilhermesantoss.itch.io/figuresfight
