@@ -14,7 +14,7 @@ One playable map(the sky map).
 Two playable characters.
 A local multiplayer battle system.
 The map features clouds that con+stantly move upwards, adding movement to the environment while the players battle.
-MORE MORE MOREEEE features and improvements will come in the future!!!
+MORE MORE MOREEEE features and improvements will be come in the future!!!
 
 ## Controls
 Both players use the same keyboard.
