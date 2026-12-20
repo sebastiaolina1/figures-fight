@@ -31,4 +31,3 @@ Enter: Jump
 This project was developed using **Godot Engine**.
 I'm still learning game development, so Figure Fight is also an opportunity for me to improve my programming skills
 This project is still in development, and I'm REALLY happy with what I've managed to create so far!
-i was used google translater in this text because i don´t know ebglis so much, I'm so sorry ): 
