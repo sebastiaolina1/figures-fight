@@ -10,8 +10,8 @@ The idea behind this project is to bring back that classic childhood feeling of 
 ## Current Version
 Figure Fight is still in development!
 Currently, the game has:
-One playable map(the sky map).
-Two playable characters.
+thow playable map(the sky map and minecraft map).
+Two playable characters with two skins.
 A local multiplayer battle system.
 The map features clouds that con+stantly move upwards, adding movement to the environment while the players battle.
 MORE MORE MOREEEE features and improvements will be come in the future!!!
@@ -20,12 +20,17 @@ MORE MORE MOREEEE features and improvements will be come in the future!!!
 Both players use the same keyboard.
 **Player 1**
 A: Move left
+
 D: Move right
-Space: Jump
+
+W: Jump
+
 **Player 2**
 J: Move left
+
 L: Move right
-Enter: Jump
+
+I: Jump
 
 ## Development
 This project was developed using **Godot Engine**.
